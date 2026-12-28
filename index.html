@@ -1401,9 +1401,9 @@
               <div class="flex items-center space-x-2 flex-wrap min-w-0 pr-2">
                 ${parsePhotoList(r.photo_url).length ? `
                   <button type="button" onclick="openRecordPhotoGallery(${r.id}, 0)" title="點擊查看全部商品照片，可左右滑動" class="relative flex flex-col items-center gap-0.5 shrink-0">
-                    <img src="${parsePhotoList(r.photo_url)[0].url}" class="w-14 h-14 rounded-xl object-cover border border-slate-200 shadow-sm hover:opacity-90 active:scale-95 transition">
+                    <img src="${parsePhotoList(r.photo_url)[0].url}" class="w-10 h-10 rounded-xl object-cover border border-slate-200 shadow-sm hover:opacity-90 active:scale-95 transition">
                     ${parsePhotoList(r.photo_url).length > 1 ? `<span class="absolute -top-1 -right-1 bg-slate-800 text-white text-[9px] rounded-full px-1.5 py-0.5">1/${parsePhotoList(r.photo_url).length}</span>` : ''}
-                    <span class="text-[10px] text-slate-500 font-semibold truncate max-w-[72px]">${String(parsePhotoList(r.photo_url)[0].name || '封面').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</span>
+                    <span class="text-[9px] text-slate-500 font-semibold truncate max-w-[52px]">${String(parsePhotoList(r.photo_url)[0].name || '封面').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</span>
                   </button>
                 ` : ''}
                 <span class="font-bold text-slate-800 text-base break-words">${r.name}</span>
